@@ -1,0 +1,25 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+# Data Engineering - Ignore Data Files
+*.parquet
+*.csv
+*.csv.gz
+*.db
+
+# Python & OS Junk
+__pycache__/
+.venv/
+.vscode/
+.DS_Store
+
+# Docker Volumes (if any local folders were made)
+pgadmin_data/
+postgres_data/
